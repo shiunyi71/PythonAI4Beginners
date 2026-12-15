@@ -15,12 +15,14 @@ This@Pa$s9
 ---|---
 光華高工 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_ghvs>
 嘉義高工 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_cyivs>
+南科實中 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_nksh>
 屏東女中 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_ptgsh>
 永平高中 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_yphs>
 新竹女中 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_hgsh>
 桃園高中 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_tysh>
 陽明高中 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_ymsc>
 臺南二中 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_tnsh>
+關山工商 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_ksivs>
 高雄中學 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_ksms>
 鼓山高中 | <https://jgirl.ddns.net/Report/FRupload/?class=115-1_HG_gssh>
 
@@ -50,11 +52,13 @@ This@Pa$s9
 ---|---
 光華高工 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_ghvs>
 嘉義高工 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_cyivs>
+南科實中 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_nksh>
 屏東女中 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_ptgsh>
 永平高中 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_yphs>
 新竹女中 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_hgsh>
 桃園高中 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_tysh>
 陽明高中 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_ymsc>
 臺南二中 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_tnsh>
+關山工商 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_ksivs>
 高雄中學 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_ksms>
 鼓山高中 | <https://jgirl.ddns.net/Report/FRreports/115-1_HG_gssh>
